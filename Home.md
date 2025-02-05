@@ -1,6 +1,6 @@
 # Welcome to the SciCo Google Summer of Code 2025 wiki!
 
-This wiki will be the central hub of information regarding the GeomScale participation in the Google Summer of Code (GSoC) 2025. Administrators are Nikolaos Cheimarios ([n.cheimarios@gmail.com](mailto:n.cheimarios@gmail.com)), Kostas Eftaxias ([eftaxiask@gmail.com](mailto:eftaxiask@gmail.com)) and Christinna-Anna Gatsiou.
+This wiki will be the central hub of information regarding the GeomScale participation in the Google Summer of Code (GSoC) 2025. Administrators are Nikolaos Cheimarios ([n.cheimarios@gmail.com](mailto:n.cheimarios@gmail.com)), Kostas Eftaxias ([eftaxiask@gmail.com](mailto:eftaxiask@gmail.com)) and Christinna-Anna Gatsiou ([christianna.gatsiou@gmail.com](mailto:christianna.gatsiou@gmail.com)).
 
 Anyone interested in participating in Google Summer of Code with SciCo should:
 
