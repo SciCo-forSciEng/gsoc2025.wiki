@@ -24,15 +24,6 @@ Email(s): (make sure to include the email you've registered on the google system
 
 Other communications channels: Skype/Google+, etc. :
 
-## Contributor affiliation ( e.g. if enrolled on some institution as PhD student or PostDoc)
-Institution:
-
-Program:
-
-Stage of completion:
-
-Contact to verify:
-
 ## Schedule Conflicts
 Please list any schedule conflict that will interfere with you treating your proposed GCoC project as a full time job in the summer. If you are applying to other internships, or have other commitments, list them.
 
