@@ -37,9 +37,9 @@ Have you been in touch with the mentors? When and how?
 ## Coding Plan and Methods
 Describe in detail your plan for completing the work. What functions will be written, how and when will you do design, how will you verify the results of your coding? The sub-section headings below are examples only. Each project is different, please make your application appropriate to the work you propose.
 
-## Describe perceived obstacles and challenges, and how you plan to overcome them.
+## Obstacles and challenges
 
-The best GSoC applications tend to be 10+ pages printed. Planning is a key part of a successful project, and demonstrates to the mentors that you are qualified and engaged.
+Describe perceived obstacles and challenges, and how you plan to overcome them. The best GSoC applications tend to be 10+ pages printed. Planning is a key part of a successful project, and demonstrates to the mentors that you are qualified and engaged.
 
 ## Timeline
 (consult GSOC schedule)
