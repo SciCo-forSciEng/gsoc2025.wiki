@@ -9,7 +9,7 @@ The projects goal is to develop the variational quantum eigensolver (VQE) to sol
 
 
 ## Size
-Large (175 hours)
+Large (350 hours)
 
 ## Skills
 Required: Python, numerical analysis principles, quantum algorithms
