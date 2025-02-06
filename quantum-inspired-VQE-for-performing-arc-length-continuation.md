@@ -5,7 +5,7 @@ Quantum-based algorithms for solving systems of equations offer a promising aven
 We have implemented a classical approach of the HHL algorithm in the context of performing arc length condinuation in 1D Bratu equation. In this project we were able to investigate various parts of the algorithm and measure its efficiency in the context of Newton iterations. 
 
 ## Details of your coding project
-We want to develop the variational quantum eigensolver (VQE) for solving systems of equations and measure its efficiency in the context of arc length continuation. 
+The projects goal is to develop the variational quantum eigensolver (VQE) to solve systems of equations and evaluate its efficiency in the context of arc length continuation.
 
 
 ## Size
