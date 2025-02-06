@@ -17,7 +17,7 @@ Required: C++, Threads Preferred: C++17, experience with physicochemical based s
 The project will accelerate Apothesis allowing higher computational times and more realistic representations of the physical/chemical phenomena.
 
 ## Mentors
-• [Nikolaos (Nikos) Cheimarios](http://users.ntua.gr/nixeimar/) <n.cheimarios at gmail.com> is a researcher with contributions in scientific software development. He has previous experience as mentor in GSoC 2020, 2022 and 2023. He is one of the authors of Apothesis, Chameleon software and several web-based scientific numerical applications.
+• [Nikolaos (Nikos) Cheimarios](http://users.ntua.gr/nixeimar/) <n.cheimarios at gmail.com> is a researcher with contributions in scientific software development. He has previous experience as mentor in 2020, 2022, 2023 and 2024. He is one of the authors of Apothesis, Chameleon software and several web-based scientific numerical applications.
 
 • [Vissarion Fisikopoulos](https://vissarion.github.io/) <vissarion.fisikopoulos at gmail.com> is an expert in mathematical software, computational geometry, and optimization, and has previous GSoC mentoring experience with Boost C++ libraries (2016-2017) and the R-project (2017). Students, please contact the first mentor after completing at least one of the tests below.
 
