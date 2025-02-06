@@ -25,7 +25,7 @@ The project will increase the available algorithms in the existin software.
 Students, the following test will be helpful. • Easy: Use the python code for solving the Bratu equation for a single parameter value. • Medium: Perform arc length continuation with the classical solver. • Hard: Perform arc length continuation with the quantum inspired solver. For tips and references contact the Mentors!
 
 ## References
-[1] N. Cheimarios, Quantum-Inspired solution branch tracking: Implementation and analysis using the 1D Bratu equation, under review (2025).
+[1] N. Cheimarios, Quantum-Inspired solution branch tracking: Implementation and analysis using the 1D Bratu equation, under review (2025).<br>
 [2] J. Tilly, H. Chen, S. Cao, D. Picozzi, K. Setia, Y. Li, E. Grant, L. Wossnig, I. Rungger, G. H. Booth, J. Tennyson, The Variational Quantum Eigensolver: a review of methods and best practices, https://doi.org/10.48550/arXiv.2111.05176
 
 ## Solutions of tests
