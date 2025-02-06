@@ -15,16 +15,11 @@ The application process has several steps. Before contacting anybody verifies th
 
 Project:
 
-<p align="center"><b> Proposed projects</b></p>
-
-<div align="center">
+<b> Proposed projects</b>
 
 | Project  | Type   | Size   |
 |-----|------|------|
-| [0.0](https://github.com/SciCo-forSciEng/gsoc2025/wiki/identifying-transition-points-in-the-ZGB-model-using-convolutional-neural-networks-(CNNs)) | R&D | Large |
-
-
-</div>
+| [identifying transition points in the ZGB model using convolutional neural networks (CNNs)](https://github.com/SciCo-forSciEng/gsoc2025/wiki/identifying-transition-points-in-the-ZGB-model-using-convolutional-neural-networks-(CNNs)) | R&D | Large |
 
 Select a project in the list and provide your personal and detailed description. If you wish to work on another idea of your own, we are pretty open as long as this serves the goal of consolidating GeomScale as a whole.
 Provide a proposal of a technical solution with your envisioned methodology. The more detailed the better.
