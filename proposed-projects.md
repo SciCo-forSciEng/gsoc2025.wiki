@@ -8,10 +8,10 @@ Mentors, please edit this wiki page, and add your ideas to the proposed projects
 
 Contributors, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project test and post a link to your solution on the proposal's wiki page.
 
-Contributors, if you are interested in a coding project related to SciCo's project that is not listed above, please try to find mentors by posting a description of your project idea on the gitter. If you find mentors, feel free to add your project idea to this wiki and write an application.
+Contributors, if you are interested in a coding project related to SciCo's project that is not listed above, please try to find mentors by posting a description of your project idea on the [gitter](https://app.gitter.im/#/room/#SciCo:gitter.im). If you find mentors, feel free to add your project idea to this wiki and write an application.
 
 # Information Candidates Should Supply
-The application process has several steps. Before contacting anybody verifies that you are eligible. The next step is to contact the mentor of the project you are interested in. You have to convince them that you are the right person to get the job done. The next step is to work out more details and to contact the mentors or the GeomScale org by providing the following information by email or by [gitter](https://gitter.im/GeomScale/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
+The application process has several steps. Before contacting anybody verifies that you are eligible. The next step is to contact the mentor of the project you are interested in. You have to convince them that you are the right person to get the job done. The next step is to work out more details and to contact the mentors or the GeomScale org by providing the following information by email or by [gitter](https://app.gitter.im/#/room/#SciCo:gitter.im).
 
 Project:
 
