@@ -23,6 +23,9 @@ Project:
 | [partitioning the computational load of Apothesis into threads](https://github.com/SciCo-forSciEng/gsoc2025/wiki/partitioning-the-computational-load-of-Apothesis-into-threads) | R&D | Medium |
 | [quantum inspired VQE for performing arc length continuation](https://github.com/SciCo-forSciEng/gsoc2025/wiki/quantum-inspired-VQE-for-performing-arc-length-continuation) | Dev | Large |
 
+| [extending the apothesis factory pattern for seamless 2D and 3D lattice integration](https://github.com/SciCo-forSciEng/gsoc2025/wiki/extending-the-apothesis-factory-pattern-for-seamless-2D-and-3D-lattice-integration) | Dev | Large |
+
+
 
 Select a project in the list and provide your personal and detailed description. If you wish to work on another idea of your own, we are pretty open as long as this serves the goal of consolidating GeomScale as a whole.
 Provide a proposal of a technical solution with your envisioned methodology. The more detailed the better.
