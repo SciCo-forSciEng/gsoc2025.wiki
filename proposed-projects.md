@@ -22,7 +22,6 @@ Project:
 | [identifying transition points in the ZGB model using convolutional neural networks (CNNs)](https://github.com/SciCo-forSciEng/gsoc2025/wiki/identifying-transition-points-in-the-ZGB-model-using-convolutional-neural-networks-(CNNs)) | R&D | Large |
 | [partitioning the computational load of Apothesis into threads](https://github.com/SciCo-forSciEng/gsoc2025/wiki/partitioning-the-computational-load-of-Apothesis-into-threads) | R&D | Medium |
 | [quantum inspired VQE for performing arc length continuation](https://github.com/SciCo-forSciEng/gsoc2025/wiki/quantum-inspired-VQE-for-performing-arc-length-continuation) | Dev | Large |
-
 | [extending the apothesis factory pattern for seamless 2D and 3D lattice integration](https://github.com/SciCo-forSciEng/gsoc2025/wiki/extending-the-apothesis-factory-pattern-for-seamless-2D-and-3D-lattice-integration) | Dev | Large |
 
 
