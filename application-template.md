@@ -3,8 +3,6 @@ This is a template that is highly recommended to follow for your applications fo
 ## Project info
 Project title:
 
-Project title:
-
 Project short title (30 characters):
 
 URL of project idea page:
