@@ -5,8 +5,7 @@ This wiki will be the central hub of information regarding the GeomScale partici
 Anyone interested in participating in Google Summer of Code with SciCo should:
 
 Learn about GSoC by reading [what the program is about](https://summerofcode.withgoogle.com/about), reviewing [past GSoC projects](https://summerofcode.withgoogle.com/archive), checking out the [announcement blog post](https://opensource.googleblog.com/2025/01/google-summer-of-code-2025-is-here.html), and familiarizing themselves with the [Program Rules](https://summerofcode.withgoogle.com/rules).
-Stay informed by joining our [mailing list](https://groups.google.com/g/scico-gsoc), where project announcements will be shared.
-Engage with the community by participating in SciCo’s [Gitter channel](https://app.gitter.im/#/room/#SciCo:gitter.im) for real-time discussions.
+Stay informed by joining our community by participating in SciCo’s [Gitter channel](https://app.gitter.im/#/room/#SciCo:gitter.im) for real-time discussions.
 
 ## Program Overview
 Selected contributors will receive compensation to work on SciCo-related projects over the summer, with options for different time commitments:
