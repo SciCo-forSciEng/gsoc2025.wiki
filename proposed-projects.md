@@ -11,7 +11,7 @@ Contributors, please look for a project that interests you in the table below. B
 Contributors, if you are interested in a coding project related to SciCo's project that is not listed above, please try to find mentors by posting a description of your project idea on the [gitter](https://app.gitter.im/#/room/#SciCo:gitter.im). If you find mentors, feel free to add your project idea to this wiki and write an application.
 
 # Information Candidates Should Supply
-The application process has several steps. Before contacting anybody verifies that you are eligible. The next step is to contact the mentor of the project you are interested in. You have to convince them that you are the right person to get the job done. The next step is to work out more details and to contact the mentors or the GeomScale org by providing the following information by email or by [gitter](https://app.gitter.im/#/room/#SciCo:gitter.im).
+The application process has several steps. Before contacting anybody verifies that you are eligible. The next step is to contact the mentor of the project you are interested in. You have to convince them that you are the right person to get the job done. The next step is to work out more details and to contact the mentors or the SciCo org by providing the following information by email or by [gitter](https://app.gitter.im/#/room/#SciCo:gitter.im).
 
 Project:
 
