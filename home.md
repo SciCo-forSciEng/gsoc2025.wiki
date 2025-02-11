@@ -1,6 +1,6 @@
 # Welcome to the SciCo Google Summer of Code 2025 wiki!
 
-This wiki will be the central hub of information regarding the GeomScale participation in the Google Summer of Code (GSoC) 2025. Administrators are Nikolaos Cheimarios ([n.cheimarios@gmail.com](mailto:n.cheimarios@gmail.com)), Kostas Eftaxias ([eftaxiask@gmail.com](mailto:eftaxiask@gmail.com)) and Christinna-Anna Gatsiou ([christianna.gatsiou@gmail.com](mailto:christianna.gatsiou@gmail.com)).
+This wiki will be the central hub of information regarding the SciCo participation in the Google Summer of Code (GSoC) 2025. Administrators are Nikolaos Cheimarios ([n.cheimarios@gmail.com](mailto:n.cheimarios@gmail.com)), Kostas Eftaxias ([eftaxiask@gmail.com](mailto:eftaxiask@gmail.com)) and Christinna-Anna Gatsiou ([christianna.gatsiou@gmail.com](mailto:christianna.gatsiou@gmail.com)).
 
 Anyone interested in participating in Google Summer of Code with SciCo should:
 
@@ -28,7 +28,7 @@ Application Process:
 After initiating contact with mentors, contributors must draft an application following the [application template](https://github.com/SciCo-forSciEng/gsoc2025/wiki/application-template).
 The application should include a detailed project timeline and a separate section with solutions to the project tests.
 Applications will be reviewed by mentors for feedback before final submission on [Google’s GSoC platform](https://summerofcode.withgoogle.com/).
-Google allocates a limited number of contributor slots to GeomScale. GeomScale administrators and mentors will rank applications based on quality and alignment with project goals. The highest-ranked applications will receive funding.
+Google allocates a limited number of contributor slots to SciCo. SciCo administrators and mentors will rank applications based on quality and alignment with project goals. The highest-ranked applications will receive funding.
 Compensation:
 
 Contributors receive a [stipend](https://developers.google.com/open-source/gsoc/help/student-stipends) from Google for writing free and open-source code over the summer.
