@@ -1,4 +1,4 @@
-This is a template that is highly recommended to follow for your applications for SciCo GSoC projects. It is based on the respective template of the GeomScale for GSoC.
+This is a template that is highly recommended to follow for your applications for SciCo GSoC projects. It is based on the respective template of the SciCo for GSoC.
 
 ## Project info
 Project title:
