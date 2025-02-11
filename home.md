@@ -20,12 +20,12 @@ Mentors can propose projects to inspire contributors. To understand the responsi
 
 ## For Contributors:
 
-Explore the [list of proposed projects](https://github.com/GeomScale/gsoc25/wiki/table-of-proposed-coding-projects) and find one that interests you.
+Explore the [list of proposed projects](https://github.com/SciCo-forSciEng/gsoc2025/wiki/proposed-projects) and find one that interests you.
 Before reaching out to project mentors, complete at least one project test. Then, email the mentors to express your interest and highlight any relevant experience.
 A strong application includes a link to an open-source C++/Python repository (depending on the project) with at least 1,000 lines of non-coursework code. The repository should have been publicly available for at least three months and show a history of meaningful commits.
 Application Process:
 
-After initiating contact with mentors, contributors must draft an application following the [application template](https://github.com/GeomScale/gsoc25/wiki/application-template).
+After initiating contact with mentors, contributors must draft an application following the [application template](https://github.com/SciCo-forSciEng/gsoc25/wiki/application-template).
 The application should include a detailed project timeline and a separate section with solutions to the project tests.
 Applications will be reviewed by mentors for feedback before final submission on [Google’s GSoC platform](https://summerofcode.withgoogle.com/).
 Google allocates a limited number of contributor slots to GeomScale. GeomScale administrators and mentors will rank applications based on quality and alignment with project goals. The highest-ranked applications will receive funding.
